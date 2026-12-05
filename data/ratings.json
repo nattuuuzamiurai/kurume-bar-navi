@@ -15,55 +15,55 @@
     "rating": 3.9,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:41.410Z"
+    "updatedAt": "2026-12-05T23:50:03.880Z"
   },
   "bar-bigisland": {
     "rating": 5,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:41.703Z"
+    "updatedAt": "2026-12-05T23:50:04.233Z"
   },
   "bar-bistro-theater": {
     "rating": 4.1,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:41.986Z"
+    "updatedAt": "2026-12-05T23:50:04.573Z"
   },
   "bar-bolester": {
     "rating": 4.9,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:42.267Z"
+    "updatedAt": "2026-12-05T23:50:04.923Z"
   },
   "bar-borracho": {
     "rating": 3.5,
     "userRatingCount": 20,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:42.547Z"
+    "updatedAt": "2026-12-05T23:50:05.263Z"
   },
   "bar-cupanddish": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-11-26T01:33:42.834Z"
+    "updatedAt": "2026-12-05T23:50:05.578Z"
   },
   "bar-ebisu": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:43.118Z"
+    "updatedAt": "2026-12-05T23:50:05.897Z"
   },
   "bar-elocho": {
     "rating": 4,
     "userRatingCount": 61,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:43.409Z"
+    "updatedAt": "2026-12-05T23:50:06.212Z"
   },
   "bar-flavor": {
     "rating": 3.7,
     "userRatingCount": 31,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:43.699Z"
+    "updatedAt": "2026-12-05T23:50:06.527Z"
   },
   "bar-huit": {
     "rating": 1,
@@ -72,82 +72,82 @@
     "updatedAt": "2026-11-28T01:05:31.244Z"
   },
   "bar-kurume-standard": {
-    "rating": 4.8,
-    "userRatingCount": 33,
+    "rating": 4.9,
+    "userRatingCount": 34,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:43.985Z"
+    "updatedAt": "2026-12-05T23:50:06.841Z"
   },
   "bar-kusumi": {
     "rating": 4.4,
-    "userRatingCount": 106,
+    "userRatingCount": 108,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:44.278Z"
+    "updatedAt": "2026-12-05T23:50:07.169Z"
   },
   "bar-lampsquare": {
     "rating": 4,
     "userRatingCount": 57,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:44.569Z"
+    "updatedAt": "2026-12-05T23:50:07.484Z"
   },
   "bar-le-coeur": {
     "rating": 4.7,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:44.856Z"
+    "updatedAt": "2026-12-05T23:50:07.802Z"
   },
   "bar-live-actor": {
     "rating": 4.5,
     "userRatingCount": 28,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-26T01:33:45.138Z"
+    "updatedAt": "2026-12-05T23:50:08.114Z"
   },
   "bar-manuka": {
     "rating": 4.1,
     "userRatingCount": 23,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:28:59.704Z"
+    "updatedAt": "2026-12-05T23:50:08.428Z"
   },
   "bar-mix": {
     "rating": 5,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:00.047Z"
+    "updatedAt": "2026-12-05T23:50:08.741Z"
   },
   "bar-oneshot": {
     "rating": 4.6,
     "userRatingCount": 88,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:00.392Z"
+    "updatedAt": "2026-12-05T23:50:09.057Z"
   },
   "bar-papermoon": {
     "rating": 4.6,
-    "userRatingCount": 104,
+    "userRatingCount": 105,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:00.732Z"
+    "updatedAt": "2026-12-05T23:50:09.371Z"
   },
   "bar-replica": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:01.067Z"
+    "updatedAt": "2026-12-05T23:50:09.687Z"
   },
   "bar-secondo": {
     "rating": 4.2,
-    "userRatingCount": 100,
+    "userRatingCount": 101,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:01.399Z"
+    "updatedAt": "2026-12-05T23:50:09.999Z"
   },
   "bar-shuffle": {
     "rating": 4.2,
     "userRatingCount": 6,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:01.735Z"
+    "updatedAt": "2026-12-05T23:50:10.312Z"
   },
   "bar-tabetaria": {
     "rating": 3.6,
     "userRatingCount": 113,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-27T01:29:02.049Z"
+    "updatedAt": "2026-12-05T23:50:10.626Z"
   },
   "bar-welmona": {
     "rating": 4.9,
