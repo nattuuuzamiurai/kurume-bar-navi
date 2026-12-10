@@ -915,19 +915,19 @@
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:51.675Z"
+    "updatedAt": "2026-12-10T07:20:36.377Z"
   },
   "lounge-ryusei": {
     "rating": 4.9,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:51.979Z"
+    "updatedAt": "2026-12-10T07:20:36.728Z"
   },
   "lounge-st-christopher": {
     "rating": 2.9,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:52.259Z"
+    "updatedAt": "2026-12-10T07:20:37.080Z"
   },
   "shisha-x": {
     "rating": 4.4,
@@ -939,115 +939,115 @@
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:52.540Z"
+    "updatedAt": "2026-12-10T07:20:37.426Z"
   },
   "snack-aramis": {
     "rating": 4.4,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:52.821Z"
+    "updatedAt": "2026-12-10T07:20:37.763Z"
   },
   "snack-belta-salone": {
     "rating": 4.8,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:53.104Z"
+    "updatedAt": "2026-12-10T07:20:38.102Z"
   },
   "snack-bluemoon": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:53.387Z"
+    "updatedAt": "2026-12-10T07:20:38.445Z"
   },
   "snack-brilliant": {
     "rating": 4.5,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:53.668Z"
+    "updatedAt": "2026-12-10T07:20:38.736Z"
   },
   "snack-calm": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:53.953Z"
+    "updatedAt": "2026-12-10T07:20:39.034Z"
   },
   "snack-charmant": {
     "rating": 4.3,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:54.237Z"
+    "updatedAt": "2026-12-10T07:20:39.371Z"
   },
   "snack-cookie": {
     "rating": 4.5,
     "userRatingCount": 13,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:54.524Z"
+    "updatedAt": "2026-12-10T07:20:39.664Z"
   },
   "snack-courage": {
-    "rating": 4.5,
-    "userRatingCount": 4,
+    "rating": 4.6,
+    "userRatingCount": 5,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:54.804Z"
+    "updatedAt": "2026-12-10T07:20:39.957Z"
   },
   "snack-ganesha": {
     "rating": 5,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:55.085Z"
+    "updatedAt": "2026-12-10T07:20:40.296Z"
   },
   "snack-hanaakari": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-11-29T23:41:55.369Z"
+    "updatedAt": "2026-12-10T07:20:40.633Z"
   },
   "snack-heart-station": {
     "rating": 4,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:20.505Z"
+    "updatedAt": "2026-12-10T07:20:40.925Z"
   },
   "snack-ichiro": {
     "rating": 3.9,
     "userRatingCount": 25,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:20.862Z"
+    "updatedAt": "2026-12-10T07:20:41.216Z"
   },
   "snack-jun": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:21.228Z"
+    "updatedAt": "2026-12-10T07:20:41.508Z"
   },
   "snack-jun-members": {
     "rating": 3.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:21.594Z"
+    "updatedAt": "2026-12-10T07:20:41.803Z"
   },
   "snack-komorebi": {
     "rating": 4.7,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:21.942Z"
+    "updatedAt": "2026-12-10T07:20:42.095Z"
   },
   "snack-koto": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:22.306Z"
+    "updatedAt": "2026-12-10T07:20:42.387Z"
   },
   "snack-l-blue": {
     "rating": 3.5,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:22.607Z"
+    "updatedAt": "2026-12-10T07:20:42.679Z"
   },
   "snack-members-e": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:22.907Z"
+    "updatedAt": "2026-12-10T07:20:42.976Z"
   },
   "snack-mitsubachi": {
     "rating": 3.9,
