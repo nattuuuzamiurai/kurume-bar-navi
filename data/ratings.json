@@ -399,43 +399,43 @@
     "rating": 4.3,
     "userRatingCount": 59,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:22.501Z"
+    "updatedAt": "2026-12-11T08:53:29.666Z"
   },
   "izakaya-kakomian": {
     "rating": 3.5,
     "userRatingCount": 310,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-02T14:53:22.853Z"
+    "updatedAt": "2026-12-11T08:53:29.977Z"
   },
   "izakaya-kalbi-yokocho": {
     "rating": 4.6,
     "userRatingCount": 33,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:23.209Z"
+    "updatedAt": "2026-12-11T08:53:30.295Z"
   },
   "izakaya-kamusa": {
     "rating": 4.1,
     "userRatingCount": 347,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:23.506Z"
+    "updatedAt": "2026-12-11T08:53:30.604Z"
   },
   "izakaya-kaneitsuho": {
     "rating": 3.7,
     "userRatingCount": 587,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:23.805Z"
+    "updatedAt": "2026-12-11T08:53:30.916Z"
   },
   "izakaya-karisamu": {
     "rating": 4.8,
     "userRatingCount": 10,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:24.156Z"
+    "updatedAt": "2026-12-11T08:53:31.227Z"
   },
   "izakaya-kasuriya": {
     "rating": 3.6,
     "userRatingCount": 71,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:24.463Z"
+    "updatedAt": "2026-12-11T08:53:31.535Z"
   },
   "izakaya-kawakko": {
     "rating": 4.2,
@@ -1053,90 +1053,90 @@
     "rating": 3.9,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:23.207Z"
+    "updatedAt": "2026-12-11T08:53:24.875Z"
   },
   "snack-nakagawa-r": {
     "rating": 4,
     "userRatingCount": 16,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:23.520Z"
+    "updatedAt": "2026-12-11T08:53:25.220Z"
   },
   "snack-nakagawa-second": {
     "rating": 4,
     "userRatingCount": 16,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:23.854Z"
+    "updatedAt": "2026-12-11T08:53:25.540Z"
   },
   "snack-orfe": {
     "rating": 4,
     "userRatingCount": 1,
     "businessStatus": "CLOSED_TEMPORARILY",
-    "updatedAt": "2026-12-01T08:19:24.152Z"
+    "updatedAt": "2026-12-11T08:53:25.852Z"
   },
   "snack-papillon": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:24.451Z"
+    "updatedAt": "2026-12-11T08:53:26.195Z"
   },
   "snack-rin": {
     "rating": 5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:24.747Z"
+    "updatedAt": "2026-12-11T08:53:26.509Z"
   },
   "snack-rinrin": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:25.043Z"
+    "updatedAt": "2026-12-11T08:53:26.849Z"
   },
   "snack-rosso": {
     "rating": 4.5,
     "userRatingCount": 10,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:25.336Z"
+    "updatedAt": "2026-12-11T08:53:27.161Z"
   },
   "snack-saito": {
     "rating": 5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:25.633Z"
+    "updatedAt": "2026-12-11T08:53:27.479Z"
   },
   "snack-sakura": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:25.933Z"
+    "updatedAt": "2026-12-11T08:53:27.791Z"
   },
   "snack-saten": {
-    "rating": null,
-    "userRatingCount": 0,
+    "rating": 5,
+    "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:26.234Z"
+    "updatedAt": "2026-12-11T08:53:28.104Z"
   },
   "snack-stella": {
     "rating": 2.3,
     "userRatingCount": 6,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:26.532Z"
+    "updatedAt": "2026-12-11T08:53:28.419Z"
   },
   "snack-takefuji": {
     "rating": 4.5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:26.827Z"
+    "updatedAt": "2026-12-11T08:53:28.731Z"
   },
   "snack-tankoumura": {
     "rating": 4.2,
     "userRatingCount": 5,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-01T08:19:27.130Z"
+    "updatedAt": "2026-12-11T08:53:29.042Z"
   },
   "snack-yuyu": {
     "rating": 3.9,
     "userRatingCount": 11,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:22.143Z"
+    "updatedAt": "2026-12-11T08:53:29.355Z"
   }
 }
