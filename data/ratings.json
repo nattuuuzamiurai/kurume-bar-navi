@@ -441,121 +441,121 @@
     "rating": 4.2,
     "userRatingCount": 404,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:24.761Z"
+    "updatedAt": "2026-12-12T09:10:05.398Z"
   },
   "izakaya-kengohyaku": {
     "rating": 3.7,
     "userRatingCount": 232,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:25.109Z"
+    "updatedAt": "2026-12-12T09:10:05.713Z"
   },
   "izakaya-kiseki-tebasaki": {
     "rating": 3.1,
     "userRatingCount": 31,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:25.467Z"
+    "updatedAt": "2026-12-12T09:10:06.032Z"
   },
   "izakaya-kokaro": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:25.772Z"
+    "updatedAt": "2026-12-12T09:10:06.344Z"
   },
   "izakaya-korean-mutsumon-pocha": {
     "rating": 3.6,
     "userRatingCount": 46,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:26.065Z"
+    "updatedAt": "2026-12-12T09:10:06.655Z"
   },
   "izakaya-kuimonoya-wan": {
     "rating": 3.4,
     "userRatingCount": 145,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:26.387Z"
+    "updatedAt": "2026-12-12T09:10:06.966Z"
   },
   "izakaya-kunsei-mammauto": {
     "rating": 4.3,
     "userRatingCount": 74,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:26.693Z"
+    "updatedAt": "2026-12-12T09:10:07.257Z"
   },
   "izakaya-kushi-tanaka": {
     "rating": 4.1,
     "userRatingCount": 389,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:27.018Z"
+    "updatedAt": "2026-12-12T09:10:07.545Z"
   },
   "izakaya-lucky-raku": {
     "rating": 4.5,
     "userRatingCount": 61,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:27.310Z"
+    "updatedAt": "2026-12-12T09:10:07.838Z"
   },
   "izakaya-makanai-dojo": {
     "rating": 3.9,
     "userRatingCount": 110,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:27.603Z"
+    "updatedAt": "2026-12-12T09:10:08.130Z"
   },
   "izakaya-marukichi": {
     "rating": 3.6,
     "userRatingCount": 41,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:27.902Z"
+    "updatedAt": "2026-12-12T09:10:08.416Z"
   },
   "izakaya-matabee": {
     "rating": 4,
-    "userRatingCount": 491,
+    "userRatingCount": 493,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:28.196Z"
+    "updatedAt": "2026-12-12T09:10:08.700Z"
   },
   "izakaya-matsuo": {
     "rating": 4,
     "userRatingCount": 64,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:28.490Z"
+    "updatedAt": "2026-12-12T09:10:08.986Z"
   },
   "izakaya-miraizaka": {
     "rating": 3.4,
     "userRatingCount": 210,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-02T14:53:28.785Z"
+    "updatedAt": "2026-12-12T09:10:09.277Z"
   },
   "izakaya-moija": {
     "rating": 3.8,
     "userRatingCount": 93,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:17.115Z"
+    "updatedAt": "2026-12-12T09:10:09.571Z"
   },
   "izakaya-momolabo": {
     "rating": 4,
     "userRatingCount": 25,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:17.468Z"
+    "updatedAt": "2026-12-12T09:10:09.856Z"
   },
   "izakaya-momonosuke": {
     "rating": 3.4,
-    "userRatingCount": 62,
+    "userRatingCount": 65,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:17.816Z"
+    "updatedAt": "2026-12-12T09:10:10.146Z"
   },
   "izakaya-motsunabe-sato": {
     "rating": 4.4,
     "userRatingCount": 10,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:18.171Z"
+    "updatedAt": "2026-12-12T09:10:10.436Z"
   },
   "izakaya-mui": {
     "rating": 3.9,
     "userRatingCount": 66,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:18.510Z"
+    "updatedAt": "2026-12-12T09:10:10.725Z"
   },
   "izakaya-muttsumon-biyori": {
     "rating": 4.5,
     "userRatingCount": 24,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:18.851Z"
+    "updatedAt": "2026-12-12T09:10:11.013Z"
   },
   "izakaya-nyanko-sakaba": {
     "rating": 4.5,
@@ -565,15 +565,15 @@
   },
   "izakaya-nyanyan-chinese": {
     "rating": 4.1,
-    "userRatingCount": 424,
+    "userRatingCount": 425,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:19.187Z"
+    "updatedAt": "2026-12-12T09:10:11.297Z"
   },
   "izakaya-okinawa-kizuna": {
     "rating": 4.1,
     "userRatingCount": 142,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-03T19:19:19.525Z"
+    "updatedAt": "2026-12-12T09:10:11.585Z"
   },
   "izakaya-oubu": {
     "rating": 3.7,
