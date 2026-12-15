@@ -63,7 +63,7 @@
     "rating": 3.7,
     "userRatingCount": 31,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:06.527Z"
+    "updatedAt": "2026-12-15T13:41:51.471Z"
   },
   "bar-huit": {
     "rating": 1,
@@ -72,88 +72,88 @@
     "updatedAt": "2026-12-08T05:57:59.146Z"
   },
   "bar-kurume-standard": {
-    "rating": 4.9,
-    "userRatingCount": 34,
+    "rating": 4.7,
+    "userRatingCount": 35,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:06.841Z"
+    "updatedAt": "2026-12-15T13:41:51.787Z"
   },
   "bar-kusumi": {
     "rating": 4.4,
-    "userRatingCount": 108,
+    "userRatingCount": 109,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:07.169Z"
+    "updatedAt": "2026-12-15T13:41:52.114Z"
   },
   "bar-lampsquare": {
     "rating": 4,
     "userRatingCount": 57,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:07.484Z"
+    "updatedAt": "2026-12-15T13:41:52.423Z"
   },
   "bar-le-coeur": {
     "rating": 4.7,
     "userRatingCount": 15,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:07.802Z"
+    "updatedAt": "2026-12-15T13:41:52.739Z"
   },
   "bar-live-actor": {
     "rating": 4.5,
     "userRatingCount": 28,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:08.114Z"
+    "updatedAt": "2026-12-15T13:41:53.040Z"
   },
   "bar-manuka": {
     "rating": 4.1,
     "userRatingCount": 23,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:08.428Z"
+    "updatedAt": "2026-12-15T13:41:53.328Z"
   },
   "bar-mix": {
     "rating": 5,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:08.741Z"
+    "updatedAt": "2026-12-15T13:41:53.615Z"
   },
   "bar-oneshot": {
     "rating": 4.6,
     "userRatingCount": 88,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:09.057Z"
+    "updatedAt": "2026-12-15T13:41:53.917Z"
   },
   "bar-papermoon": {
     "rating": 4.6,
     "userRatingCount": 105,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:09.371Z"
+    "updatedAt": "2026-12-15T13:41:54.208Z"
   },
   "bar-replica": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:09.687Z"
+    "updatedAt": "2026-12-15T13:41:54.491Z"
   },
   "bar-secondo": {
     "rating": 4.2,
     "userRatingCount": 101,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:09.999Z"
+    "updatedAt": "2026-12-15T13:41:54.774Z"
   },
   "bar-shuffle": {
     "rating": 4.2,
     "userRatingCount": 6,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:10.312Z"
+    "updatedAt": "2026-12-15T13:41:55.058Z"
   },
   "bar-tabetaria": {
     "rating": 3.6,
     "userRatingCount": 113,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-05T23:50:10.626Z"
+    "updatedAt": "2026-12-15T13:41:55.342Z"
   },
   "bar-welmona": {
     "rating": 4.9,
     "userRatingCount": 30,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:25.487Z"
+    "updatedAt": "2026-12-15T13:41:55.640Z"
   },
   "club-313": {
     "rating": 5,
@@ -183,25 +183,25 @@
     "rating": 3.8,
     "userRatingCount": 20,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:25.826Z"
+    "updatedAt": "2026-12-15T13:41:55.928Z"
   },
   "concafe-kurukuru-bakyun": {
     "rating": 4.7,
     "userRatingCount": 6,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:26.165Z"
+    "updatedAt": "2026-12-15T13:41:56.215Z"
   },
   "concafe-paracora": {
     "rating": 2.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:26.501Z"
+    "updatedAt": "2026-12-15T13:41:56.503Z"
   },
   "concafe-seventh-heaven": {
     "rating": 4.3,
     "userRatingCount": 38,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:26.813Z"
+    "updatedAt": "2026-12-15T13:41:56.794Z"
   },
   "girlsbar-axia": {
     "rating": 4.7,
@@ -231,19 +231,19 @@
     "rating": 4.2,
     "userRatingCount": 314,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:27.119Z"
+    "updatedAt": "2026-12-15T13:41:57.079Z"
   },
   "izakaya-arbequina": {
     "rating": 4.4,
     "userRatingCount": 76,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:27.431Z"
+    "updatedAt": "2026-12-15T13:41:57.376Z"
   },
   "izakaya-bansun": {
     "rating": 4.6,
     "userRatingCount": 58,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:27.739Z"
+    "updatedAt": "2026-12-15T13:41:57.664Z"
   },
   "izakaya-bonbori": {
     "rating": 4,
