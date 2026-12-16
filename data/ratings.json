@@ -249,127 +249,127 @@
     "rating": 4,
     "userRatingCount": 45,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:28.044Z"
+    "updatedAt": "2026-12-16T08:22:06.219Z"
   },
   "izakaya-bracca-brocco": {
     "rating": 4.3,
     "userRatingCount": 36,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:28.353Z"
+    "updatedAt": "2026-12-16T08:22:06.568Z"
   },
   "izakaya-brioso": {
     "rating": 4.3,
     "userRatingCount": 164,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:28.666Z"
+    "updatedAt": "2026-12-16T08:22:06.905Z"
   },
   "izakaya-buonricordo": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-06T23:55:28.991Z"
+    "updatedAt": "2026-12-16T08:22:07.247Z"
   },
   "izakaya-choutei": {
     "rating": 4.4,
     "userRatingCount": 164,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:29.616Z"
+    "updatedAt": "2026-12-16T08:22:07.907Z"
   },
   "izakaya-ciaogola-van": {
     "rating": 4,
     "userRatingCount": 46,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:29.921Z"
+    "updatedAt": "2026-12-16T08:22:08.222Z"
   },
   "izakaya-daisen": {
     "rating": 3.9,
-    "userRatingCount": 83,
+    "userRatingCount": 84,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:30.240Z"
+    "updatedAt": "2026-12-16T08:22:08.542Z"
   },
   "izakaya-delica-amenita": {
     "rating": 3.8,
     "userRatingCount": 29,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-06T23:55:30.549Z"
+    "updatedAt": "2026-12-16T08:22:08.860Z"
   },
   "izakaya-gekkoyoku": {
     "rating": 3.8,
     "userRatingCount": 148,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:30.854Z"
+    "updatedAt": "2026-12-16T08:22:09.177Z"
   },
   "izakaya-geta": {
     "rating": 4.1,
     "userRatingCount": 94,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:31.160Z"
+    "updatedAt": "2026-12-16T08:22:09.495Z"
   },
   "izakaya-ginshari": {
     "rating": 4.7,
-    "userRatingCount": 964,
+    "userRatingCount": 983,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:31.468Z"
+    "updatedAt": "2026-12-16T08:22:09.813Z"
   },
   "izakaya-goju-ban": {
     "rating": 4.3,
-    "userRatingCount": 423,
+    "userRatingCount": 424,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:31.776Z"
+    "updatedAt": "2026-12-16T08:22:10.134Z"
   },
   "izakaya-gokuu": {
     "rating": 4.2,
     "userRatingCount": 46,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:32.085Z"
+    "updatedAt": "2026-12-16T08:22:10.448Z"
   },
   "izakaya-gonanbou": {
     "rating": 4.3,
     "userRatingCount": 84,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:55.105Z"
+    "updatedAt": "2026-12-16T08:22:10.768Z"
   },
   "izakaya-grill-party": {
-    "rating": 4.2,
+    "rating": 4.3,
     "userRatingCount": 18,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:55.460Z"
+    "updatedAt": "2026-12-16T08:22:11.084Z"
   },
   "izakaya-gui-ya": {
     "rating": 5,
     "userRatingCount": 21,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:55.816Z"
+    "updatedAt": "2026-12-16T08:22:11.403Z"
   },
   "izakaya-hamada": {
     "rating": 4.2,
     "userRatingCount": 32,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:56.167Z"
+    "updatedAt": "2026-12-16T08:22:11.719Z"
   },
   "izakaya-hanhan": {
     "rating": 4.3,
     "userRatingCount": 111,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:56.507Z"
+    "updatedAt": "2026-12-16T08:22:12.035Z"
   },
   "izakaya-hidamari-hiyoshi": {
     "rating": 4.5,
-    "userRatingCount": 489,
+    "userRatingCount": 504,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:56.866Z"
+    "updatedAt": "2026-12-16T08:22:12.354Z"
   },
   "izakaya-hidamari-honten": {
     "rating": 4.5,
-    "userRatingCount": 800,
+    "userRatingCount": 820,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-08T05:57:57.204Z"
+    "updatedAt": "2026-12-16T08:22:12.670Z"
   },
   "izakaya-hiroya": {
     "rating": 4.2,
     "userRatingCount": 215,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-08T05:57:57.558Z"
+    "updatedAt": "2026-12-16T08:22:12.989Z"
   },
   "izakaya-hirukara-shinkichi": {
     "rating": 4.1,
@@ -669,7 +669,7 @@
     "rating": 3.2,
     "userRatingCount": 39,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-06T23:55:29.305Z"
+    "updatedAt": "2026-12-16T08:22:07.589Z"
   },
   "izakaya-tashu": {
     "rating": 4.6,
