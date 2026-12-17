@@ -831,103 +831,103 @@
     "rating": 3.5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:35.729Z"
+    "updatedAt": "2026-12-17T21:46:44.897Z"
   },
   "kyabakura-precious": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:36.064Z"
+    "updatedAt": "2026-12-17T21:46:45.202Z"
   },
   "kyabakura-rady": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:36.425Z"
+    "updatedAt": "2026-12-17T21:46:45.539Z"
   },
   "kyabakura-richard": {
     "rating": 5,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:36.781Z"
+    "updatedAt": "2026-12-17T21:46:45.876Z"
   },
   "kyabakura-swarovski": {
     "rating": 4,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:37.080Z"
+    "updatedAt": "2026-12-17T21:46:46.183Z"
   },
   "lounge-aoi": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:37.373Z"
+    "updatedAt": "2026-12-17T21:46:46.528Z"
   },
   "lounge-athena": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:37.667Z"
+    "updatedAt": "2026-12-17T21:46:46.861Z"
   },
   "lounge-carat": {
-    "rating": 4.5,
-    "userRatingCount": 2,
+    "rating": 4.3,
+    "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:37.961Z"
+    "updatedAt": "2026-12-17T21:46:47.177Z"
   },
   "lounge-chester": {
     "rating": 2,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:38.255Z"
+    "updatedAt": "2026-12-17T21:46:47.478Z"
   },
   "lounge-endless": {
     "rating": 4.1,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:38.550Z"
+    "updatedAt": "2026-12-17T21:46:47.789Z"
   },
   "lounge-kanade": {
     "rating": 5,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:38.849Z"
+    "updatedAt": "2026-12-17T21:46:48.104Z"
   },
   "lounge-lepin": {
     "rating": 4.1,
     "userRatingCount": 18,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:39.138Z"
+    "updatedAt": "2026-12-17T21:46:48.409Z"
   },
   "lounge-megami": {
     "rating": 3.8,
     "userRatingCount": 6,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-09T03:13:39.432Z"
+    "updatedAt": "2026-12-17T21:46:48.710Z"
   },
   "lounge-new-impact": {
     "rating": 3.3,
     "userRatingCount": 3,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-09T03:13:39.722Z"
+    "updatedAt": "2026-12-17T21:46:49.013Z"
   },
   "lounge-papico": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:36.377Z"
+    "updatedAt": "2026-12-17T21:46:49.318Z"
   },
   "lounge-ryusei": {
     "rating": 4.9,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:36.728Z"
+    "updatedAt": "2026-12-17T21:46:49.623Z"
   },
   "lounge-st-christopher": {
     "rating": 2.9,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:37.080Z"
+    "updatedAt": "2026-12-17T21:46:49.926Z"
   },
   "shisha-x": {
     "rating": 4.4,
@@ -939,31 +939,31 @@
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:37.426Z"
+    "updatedAt": "2026-12-17T21:46:50.233Z"
   },
   "snack-aramis": {
     "rating": 4.4,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:37.763Z"
+    "updatedAt": "2026-12-17T21:46:50.537Z"
   },
   "snack-belta-salone": {
     "rating": 4.8,
-    "userRatingCount": 4,
+    "userRatingCount": 5,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:38.102Z"
+    "updatedAt": "2026-12-17T21:46:50.844Z"
   },
   "snack-bluemoon": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:38.445Z"
+    "updatedAt": "2026-12-17T21:46:51.151Z"
   },
   "snack-brilliant": {
     "rating": 4.5,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-10T07:20:38.736Z"
+    "updatedAt": "2026-12-17T21:46:51.453Z"
   },
   "snack-calm": {
     "rating": null,
