@@ -177,7 +177,7 @@
     "rating": 3.8,
     "userRatingCount": 34,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:13.333Z"
+    "updatedAt": "2026-12-25T22:28:46.690Z"
   },
   "concafe-hakuchumu": {
     "rating": 3.6,
@@ -207,25 +207,25 @@
     "rating": 4.7,
     "userRatingCount": 26,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:13.634Z"
+    "updatedAt": "2026-12-25T22:28:47.030Z"
   },
   "girlsbar-platinum-seven": {
     "rating": 4.4,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:13.932Z"
+    "updatedAt": "2026-12-25T22:28:47.369Z"
   },
   "girlsbar-secret": {
     "rating": 5,
     "userRatingCount": 12,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:14.239Z"
+    "updatedAt": "2026-12-25T22:28:47.705Z"
   },
   "girlsbar-tree": {
     "rating": 3.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:14.542Z"
+    "updatedAt": "2026-12-25T22:28:48.019Z"
   },
   "izakaya-amenita-pizzeria": {
     "rating": 4.2,
@@ -561,7 +561,7 @@
     "rating": 4.5,
     "userRatingCount": 8,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:14.847Z"
+    "updatedAt": "2026-12-25T22:28:48.328Z"
   },
   "izakaya-nyanyan-chinese": {
     "rating": 4.1,
@@ -783,97 +783,97 @@
     "rating": 4.6,
     "userRatingCount": 5,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:15.153Z"
+    "updatedAt": "2026-12-25T22:28:48.634Z"
   },
   "kyabakura-crescent": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:15.459Z"
+    "updatedAt": "2026-12-25T22:28:48.940Z"
   },
   "kyabakura-dolce": {
     "rating": 4.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:15.770Z"
+    "updatedAt": "2026-12-25T22:28:49.245Z"
   },
   "kyabakura-globe": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:16.238Z"
+    "updatedAt": "2026-12-25T22:28:49.553Z"
   },
   "kyabakura-hal": {
     "rating": 5,
     "userRatingCount": 4,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:16.541Z"
+    "updatedAt": "2026-12-25T22:28:49.858Z"
   },
   "kyabakura-honey": {
     "rating": 3.5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:16.951Z"
+    "updatedAt": "2026-12-25T22:28:50.164Z"
   },
   "kyabakura-laluna": {
     "rating": 4.2,
     "userRatingCount": 5,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:17.443Z"
+    "updatedAt": "2026-12-25T22:28:50.483Z"
   },
   "kyabakura-lounge-loop": {
-    "rating": 3.1,
-    "userRatingCount": 8,
+    "rating": 3,
+    "userRatingCount": 9,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-16T23:45:17.868Z"
+    "updatedAt": "2026-12-25T22:28:50.792Z"
   },
   "kyabakura-moncoeur": {
     "rating": 3.5,
     "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:44.897Z"
+    "updatedAt": "2026-12-25T22:28:51.105Z"
   },
   "kyabakura-precious": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:45.202Z"
+    "updatedAt": "2026-12-25T22:28:51.414Z"
   },
   "kyabakura-rady": {
     "rating": 5,
     "userRatingCount": 1,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:45.539Z"
+    "updatedAt": "2026-12-25T22:28:51.720Z"
   },
   "kyabakura-richard": {
     "rating": 5,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:45.876Z"
+    "updatedAt": "2026-12-25T22:28:52.033Z"
   },
   "kyabakura-swarovski": {
     "rating": 4,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:46.183Z"
+    "updatedAt": "2026-12-25T22:28:52.343Z"
   },
   "lounge-aoi": {
-    "rating": 5,
-    "userRatingCount": 1,
+    "rating": 3,
+    "userRatingCount": 2,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:46.528Z"
+    "updatedAt": "2026-12-25T22:28:52.649Z"
   },
   "lounge-athena": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:46.861Z"
+    "updatedAt": "2026-12-25T22:28:52.955Z"
   },
   "lounge-carat": {
     "rating": 4.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-17T21:46:47.177Z"
+    "updatedAt": "2026-12-25T22:28:53.265Z"
   },
   "lounge-chester": {
     "rating": 2,
