@@ -189,19 +189,19 @@
     "rating": 4.7,
     "userRatingCount": 7,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:27.768Z"
+    "updatedAt": "2027-01-01T23:15:12.805Z"
   },
   "concafe-paracora": {
     "rating": 2.3,
     "userRatingCount": 3,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:28.049Z"
+    "updatedAt": "2027-01-01T23:15:13.115Z"
   },
   "concafe-seventh-heaven": {
     "rating": 4.3,
     "userRatingCount": 38,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:28.334Z"
+    "updatedAt": "2027-01-01T23:15:13.447Z"
   },
   "girlsbar-axia": {
     "rating": 4.7,
@@ -231,109 +231,109 @@
     "rating": 4.2,
     "userRatingCount": 315,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:28.615Z"
+    "updatedAt": "2027-01-01T23:15:13.777Z"
   },
   "izakaya-arbequina": {
     "rating": 4.4,
     "userRatingCount": 76,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:28.893Z"
+    "updatedAt": "2027-01-01T23:15:14.110Z"
   },
   "izakaya-bansun": {
     "rating": 4.6,
-    "userRatingCount": 58,
+    "userRatingCount": 59,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:29.172Z"
+    "updatedAt": "2027-01-01T23:15:14.417Z"
   },
   "izakaya-bonbori": {
     "rating": 4,
     "userRatingCount": 45,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:29.455Z"
+    "updatedAt": "2027-01-01T23:15:14.742Z"
   },
   "izakaya-bracca-brocco": {
     "rating": 4.3,
     "userRatingCount": 36,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:29.737Z"
+    "updatedAt": "2027-01-01T23:15:15.070Z"
   },
   "izakaya-brioso": {
     "rating": 4.3,
-    "userRatingCount": 164,
+    "userRatingCount": 166,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:30.016Z"
+    "updatedAt": "2027-01-01T23:15:15.377Z"
   },
   "izakaya-buonricordo": {
     "rating": null,
     "userRatingCount": 0,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-23T22:34:30.296Z"
+    "updatedAt": "2027-01-01T23:15:15.687Z"
   },
   "izakaya-choutei": {
     "rating": 4.4,
-    "userRatingCount": 167,
+    "userRatingCount": 166,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:30.859Z"
+    "updatedAt": "2027-01-01T23:15:16.314Z"
   },
   "izakaya-ciaogola-van": {
     "rating": 4,
-    "userRatingCount": 46,
+    "userRatingCount": 47,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:31.140Z"
+    "updatedAt": "2027-01-01T23:15:16.621Z"
   },
   "izakaya-daisen": {
     "rating": 3.9,
     "userRatingCount": 84,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:31.421Z"
+    "updatedAt": "2027-01-01T23:15:16.928Z"
   },
   "izakaya-delica-amenita": {
     "rating": 3.8,
     "userRatingCount": 29,
     "businessStatus": "CLOSED_PERMANENTLY",
-    "updatedAt": "2026-12-24T22:29:12.587Z"
+    "updatedAt": "2027-01-01T23:15:17.236Z"
   },
   "izakaya-gekkoyoku": {
     "rating": 3.8,
     "userRatingCount": 148,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:12.930Z"
+    "updatedAt": "2027-01-01T23:15:17.542Z"
   },
   "izakaya-geta": {
     "rating": 4.1,
     "userRatingCount": 94,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:13.273Z"
+    "updatedAt": "2027-01-01T23:15:17.848Z"
   },
   "izakaya-ginshari": {
     "rating": 4.7,
-    "userRatingCount": 1000,
+    "userRatingCount": 1026,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:13.604Z"
+    "updatedAt": "2027-01-01T23:15:18.161Z"
   },
   "izakaya-goju-ban": {
     "rating": 4.3,
     "userRatingCount": 425,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:13.905Z"
+    "updatedAt": "2027-01-01T23:15:18.473Z"
   },
   "izakaya-gokuu": {
     "rating": 4.2,
-    "userRatingCount": 46,
+    "userRatingCount": 47,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:14.232Z"
+    "updatedAt": "2027-01-01T23:15:18.780Z"
   },
   "izakaya-gonanbou": {
     "rating": 4.3,
     "userRatingCount": 84,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:14.535Z"
+    "updatedAt": "2027-01-01T23:15:19.088Z"
   },
   "izakaya-grill-party": {
     "rating": 4.3,
     "userRatingCount": 18,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-24T22:29:14.832Z"
+    "updatedAt": "2027-01-01T23:15:19.399Z"
   },
   "izakaya-gui-ya": {
     "rating": 5,
@@ -666,10 +666,10 @@
     "updatedAt": "2026-12-29T23:05:31.652Z"
   },
   "izakaya-tantanen": {
-    "rating": 3.2,
-    "userRatingCount": 39,
+    "rating": 3.3,
+    "userRatingCount": 41,
     "businessStatus": "OPERATIONAL",
-    "updatedAt": "2026-12-23T22:34:30.578Z"
+    "updatedAt": "2027-01-01T23:15:16.008Z"
   },
   "izakaya-tashu": {
     "rating": 4.6,
